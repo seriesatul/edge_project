@@ -1,0 +1,25 @@
+# REPLACE the content of config/competitors.yaml with this
+
+- name: "TechCrunch AI News"
+  url: "https://techcrunch.com/category/artificial-intelligence/"
+  summary_style: "a one-sentence summary focused on the business implications"
+  article_selector: 
+    tag: "div"
+    class: "article-content"
+  scraper_config:
+    container_tag: "div"
+    container_class: "loop-card__content"
+    title_tag: "h3"
+    link_tag: "a"
+
+- name: "Stripe Blog"
+  url: "https://stripe.com/blog"
+  summary_style: "a two-sentence summary focused on new product features or developer updates"
+  article_selector:
+    tag: "div"
+    class: "BlogIndexPost__title" # Note: This class is auto-generated and might change.
+  scraper_config:
+    container_tag: "article"
+    container_class: "" # Finds all <article> tags since there's no unique class
+    title_tag: "h1"
+    link_tag: "a"
